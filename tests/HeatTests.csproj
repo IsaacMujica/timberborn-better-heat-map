@@ -7,6 +7,6 @@
     <Nullable>disable</Nullable>
   </PropertyGroup>
   <ItemGroup>
-    <Compile Include="HeatTests.cs;../src/HeatGrid.cs;../src/LiveGrid.cs;../src/MapValues.cs;../src/TaskGroups.cs;../src/HeatHtml.cs;../src/HeatSettings.cs;../src/HeatView.cs;../src/Coverage.cs;../src/WalkerStats.cs;../src/BigMapModel.cs;../src/CharacterLog.cs;../src/TimeBudget.cs;../src/NearbyPlaces.cs;../src/MoveBatch.cs;../src/Background.cs;../src/CityModel.cs" />
+    <Compile Include="HeatTests.cs;../src/HeatGrid.cs;../src/LiveGrid.cs;../src/MapValues.cs;../src/TaskGroups.cs;../src/HeatHtml.cs;../src/HeatSettings.cs;../src/HeatView.cs;../src/Coverage.cs;../src/WalkerStats.cs;../src/BigMapModel.cs;../src/CharacterLog.cs;../src/TimeBudget.cs;../src/NearbyPlaces.cs;../src/MoveBatch.cs;../src/Background.cs;../src/CityModel.cs;../src/TrackingColours.cs" />
   </ItemGroup>
 </Project>

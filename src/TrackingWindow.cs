@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Globalization;
 using System.Text;
 using Timberborn.BaseComponentSystem;
+using Timberborn.CoreUI;
 using Timberborn.EntityPanelSystem;
 using Timberborn.Localization;
 using Timberborn.SingletonSystem;
@@ -18,7 +19,11 @@ namespace TimberbornCityHeatMap
         private readonly TrackingWindow _window;
         private readonly ILoc _loc;
         private VisualElement _root;
-        private Label _summary;
+        private Label _title, _detail;
+        private Button _button;
+        // VisualElement.pseudoStates is internal; Hover = 2 and Active = 1 in Unity's PseudoStates.
+        private static readonly System.Reflection.PropertyInfo PseudoStates = typeof(VisualElement).GetProperty("pseudoStates", System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic);
+        private const int HoverOrActive = 1 | 2;
         private CharacterTracker.Tracked _shown;
 
         public TrackingFragment(CharacterTracker tracker, TrackingWindow window, ILoc loc)
@@ -30,19 +35,64 @@ namespace TimberbornCityHeatMap
 
         public VisualElement InitializeFragment()
         {
-            _root = new VisualElement();
+            // The stock fragment box, text and button classes (EntityPanelCommonStyle in the game's UI), so the
+            // bar looks like the panel's other sections instead of lying on the open map.
+            _root = new NineSliceVisualElement();
+            _root.AddToClassList("entity-sub-panel");
+            _root.AddToClassList("bg-sub-box--green");
             _root.style.flexDirection = FlexDirection.Row;
             _root.style.alignItems = Align.Center;
-            _summary = new Label();
-            _summary.style.flexGrow = 1;
-            _summary.style.flexShrink = 1;
-            _summary.style.whiteSpace = WhiteSpace.Normal;
-            _summary.style.fontSize = 12;
-            _summary.style.color = new Color(0.93f, 0.89f, 0.78f);
-            _root.Add(_summary);
-            _root.Add(HeatMapPanel.MakeChip(_loc.T("CityHeatMap.Tracking.Button"), () => { if (_shown != null) _window.Open(_shown); }));
+            _root.style.paddingLeft = _root.style.paddingRight = 12;
+            _root.style.paddingTop = _root.style.paddingBottom = 10;
+            // Two lines on the left; they wrap before the button instead of running under it.
+            var text = new VisualElement();
+            text.style.flexGrow = 1;
+            text.style.flexShrink = 1;
+            text.style.flexBasis = 0;
+            text.style.minWidth = 0;
+            _title = Line("entity-panel__heading-text");
+            _detail = Line("entity-panel__sub-text");
+            _detail.style.marginTop = 2;
+            text.Add(_title);
+            text.Add(_detail);
+            _root.Add(text);
+            // NineSliceButton is internal to the game; it draws the stock button's sliced frame from these classes.
+            var stock = Type.GetType("Timberborn.CoreUI.NineSliceButton, Timberborn.CoreUI");
+            _button = stock != null ? (Button)Activator.CreateInstance(stock, true) : new Button();
+            _button.AddToClassList("entity-fragment__button");
+            _button.AddToClassList("entity-fragment__button--green");
+            // Stock buttons (e.g. the district center's Migrate) carry their text as a Label child with entity-panel__text;
+            // the button's own text is drawn in Unity's dark default colour.
+            var caption = new Label(_loc.T("CityHeatMap.Tracking.Button"));
+            caption.AddToClassList("entity-panel__text");
+            _button.Add(caption);
+            // The stock hover/press picture is lighter but keeps the text colour, so the label goes white then.
+            // Style resolution follows every pseudo-state change of the button, whatever set it.
+            ColorUtility.TryParseHtmlString(TrackingColours.HoverText, out var hoverText);
+            _button.RegisterCallback<CustomStyleResolvedEvent>(_ =>
+                caption.style.color = (Convert.ToInt32(PseudoStates?.GetValue(_button)) & HoverOrActive) != 0 ? new StyleColor(hoverText) : StyleKeyword.Null);
+            _button.clicked += () => { if (_shown != null) _window.Open(_shown); };
+            // As wide as its text, so line 1 keeps most of the bar.
+            _button.style.flexGrow = 0;
+            _button.style.flexShrink = 0;
+            _button.style.flexBasis = StyleKeyword.Auto;
+            _button.style.width = StyleKeyword.Auto;
+            _button.style.minWidth = StyleKeyword.Auto;
+            _button.style.maxWidth = Length.Percent(35);
+            _button.style.alignSelf = Align.Center;
+            _button.style.marginLeft = 10;
+            _root.Add(_button);
             _root.style.display = DisplayStyle.None;
             return _root;
+        }
+
+        private static Label Line(string kind)
+        {
+            var label = new Label();
+            label.AddToClassList("entity-panel__text");
+            label.AddToClassList(kind);
+            label.style.whiteSpace = WhiteSpace.Normal;
+            return label;
         }
 
         public void ShowFragment(BaseComponent entity)
@@ -61,14 +111,17 @@ namespace TimberbornCityHeatMap
         public void UpdateFragment()
         {
             if (_shown == null) return;
-            if (!HeatSettings.On(Measure.Tracking)) { _summary.text = _loc.T("CityHeatMap.Tracking.Off"); return; }
+            if (!HeatSettings.On(Measure.Tracking)) { _title.text = _loc.T("CityHeatMap.Tracking.Off"); _detail.text = ""; return; }
             var log = _shown.Log;
             var commute = log.Average(TripKind.HomeToWork);
             var debuffs = 0;
             foreach (var d in log.DebuffsAtWork) debuffs += d.Value;
-            _summary.text = commute.Count == 0
-                ? Format("CityHeatMap.Tracking.ShortNoTrips", debuffs)
-                : Format("CityHeatMap.Tracking.Short", commute.Hours, commute.Metres, commute.Count, debuffs);
+            _title.text = commute.Count == 0
+                ? _loc.T("CityHeatMap.Tracking.ShortNoTrips")
+                : Format("CityHeatMap.Tracking.Short", commute.Hours, commute.Metres);
+            _detail.text = commute.Count == 0
+                ? Format("CityHeatMap.Tracking.ShortDebuffs", debuffs)
+                : Format(commute.Count == 1 ? "CityHeatMap.Tracking.ShortTrip" : "CityHeatMap.Tracking.ShortTrips", commute.Count, debuffs);
         }
 
         private string Format(string key, params object[] args) => string.Format(CultureInfo.InvariantCulture, _loc.T(key), args);

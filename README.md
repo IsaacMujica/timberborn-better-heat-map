@@ -46,7 +46,7 @@ Each map shows **Now** (movement fades by half every game hour) or **Since loadi
 ![The Tasks map](pictures/06-by-task.jpg)
 
 ### Follow one beaver
-**Tracking** in a beaver's window shows its average and latest trips, the tasks it walks for, and its day split into work, travel, idle, sleep and other things. **Show on map** draws its trips on the big map. The tips are estimates from the trips it made.
+A box in a beaver's window shows the length of its way from home to work, how many of those trips it made, and its debuffs at work. The **Tracking** button beside it opens a window with its average and latest trips, the tasks it walks for, and its day split into work, travel, idle, sleep and other things. **Show on map** draws its trips on the big map. The tips are estimates from the trips it made.
 
 ![The Tracking window of one beaver, with its tips](pictures/02-tracking.jpg)
 
@@ -99,7 +99,7 @@ Post in the Discussions tab of the [Workshop page](https://steamcommunity.com/sh
 
 ## About
 
-- Version described: 0.3.3.1. The version history is in the Workshop page's Change Notes.
+- Version described: 0.3.3.4. The version history is in the Workshop page's Change Notes.
 - Made with the help of AI: AI tools were used to write, test and document this mod.
 - Licence: [MIT](LICENSE). You may reuse and change this code if you keep the copyright notice. It covers this repository only, not the game or other mods.
 - This is a fan-made mod. It is not made or endorsed by Mechanistry.

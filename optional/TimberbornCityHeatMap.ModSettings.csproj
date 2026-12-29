@@ -5,7 +5,7 @@
   <PropertyGroup>
     <PathMap>$([System.IO.Path]::GetFullPath('$(MSBuildProjectDirectory)\..'))=/src</PathMap>
     <TargetFramework>netstandard2.1</TargetFramework>
-    <Version>0.3.3.1</Version>
+    <Version>0.3.3.4</Version>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TimberbornCityHeatMap.ModSettings</AssemblyName>

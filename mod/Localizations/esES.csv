@@ -62,8 +62,11 @@ CityHeatMap.Panel.TaskMetres,Metros por tarea:,Walking: prefix of the metres-per
 CityHeatMap.Panel.HalfLife,"Vida media del desvanecimiento (h, 0 = desactivado)",Stepper label: game hours for recorded heat to halve
 CityHeatMap.Panel.TravelUnknown,"{0} obras sin puntos de acceso en el juego (desconocidas, no medidas)",Travel: sites with an empty access list
 CityHeatMap.Tracking.Button,Seguimiento,Selection window button
-CityHeatMap.Tracking.Short,"Casa al trabajo {0:0.0} h, {1:0} m ({2} viajes). Penalizaciones en el trabajo: {3}",Fragment summary
-CityHeatMap.Tracking.ShortNoTrips,"Aún sin viaje de casa al trabajo. Penalizaciones en el trabajo: {0}",Fragment summary without trips
+CityHeatMap.Tracking.Short,"Casa al trabajo: {0:0.00} h, {1:0} m",Fragment line 1
+CityHeatMap.Tracking.ShortNoTrips,Aún sin viaje de casa al trabajo,Fragment line 1 without trips
+CityHeatMap.Tracking.ShortDebuffs,"Penalizaciones en el trabajo: {0}",Fragment line 2 without trips
+CityHeatMap.Tracking.ShortTrip,"{0} viaje. Penalizaciones en el trabajo: {1}",Fragment line 2 with one trip
+CityHeatMap.Tracking.ShortTrips,"{0} viajes. Penalizaciones en el trabajo: {1}",Fragment line 2
 CityHeatMap.Tracking.Title,Seguimiento: {0},Window title with the name
 CityHeatMap.Tracking.ShowOnMap,Ver en el mapa,Button: highlight on the big map
 CityHeatMap.Tracking.Gone,"Este personaje ya no está, o se reinició el seguimiento.",Window text after death

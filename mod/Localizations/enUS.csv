@@ -62,8 +62,11 @@ CityHeatMap.Panel.TaskMetres,Metres by task:,Walking: prefix of the metres-per-t
 CityHeatMap.Panel.HalfLife,"Fade half-life (h, 0 = off)",Stepper label: game hours for recorded heat to halve
 CityHeatMap.Panel.TravelUnknown,"{0} sites have no access points listed by the game (unknown, not measured)",Travel: sites with an empty access list
 CityHeatMap.Tracking.Button,Tracking,Selection window button
-CityHeatMap.Tracking.Short,"Home to work {0:0.0} h, {1:0} m ({2} trips). Debuffs at work: {3}",Fragment summary
-CityHeatMap.Tracking.ShortNoTrips,"No home-to-work trip yet. Debuffs at work: {0}",Fragment summary without trips
+CityHeatMap.Tracking.Short,"Home to work: {0:0.00} h, {1:0} m",Fragment line 1
+CityHeatMap.Tracking.ShortNoTrips,No trip from home to work yet,Fragment line 1 without trips
+CityHeatMap.Tracking.ShortDebuffs,"Debuffs at work: {0}",Fragment line 2 without trips
+CityHeatMap.Tracking.ShortTrip,"{0} trip. Debuffs at work: {1}",Fragment line 2 with one trip
+CityHeatMap.Tracking.ShortTrips,"{0} trips. Debuffs at work: {1}",Fragment line 2
 CityHeatMap.Tracking.Title,Tracking: {0},Window title with the name
 CityHeatMap.Tracking.ShowOnMap,Show on map,Button: highlight on the big map
 CityHeatMap.Tracking.Gone,"This character is gone, or tracking was reset.",Window text after death

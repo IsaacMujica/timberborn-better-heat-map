@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using System;
+using System.Globalization;
 using System.IO;
 using System.Linq;
 using TimberbornCityHeatMap;
@@ -961,6 +962,22 @@ internal static class HeatTests
             .Select(l => l.Split(',')[0].Substring("CityHeatMap.Maps.Name.".Length).Replace('.', '-')).ToList();
         var missing = mapIds.Where(i => !File.Exists(Path.Combine(spriteDir, i + ".png")) || !File.Exists(Path.Combine(spriteDir, i + ".png.meta.json"))).ToList();
         Check(mapIds.Count == 16 && missing.Count == 0, "every map has an icon png and meta" + (missing.Count > 0 ? ": missing " + string.Join(" ", missing) : ""));
+
+        // 0.3.3.2: the Tracking bar's two lines stay short next to its button, even for a long commute.
+        foreach (var lang in new[] { "enUS", "esES" })
+        {
+            string Loc(string key)
+            {
+                var rest = File.ReadAllLines(Path.Combine(locDir, lang + ".csv")).First(l => l.StartsWith("CityHeatMap.Tracking." + key + ",")).Substring(("CityHeatMap.Tracking." + key + ",").Length);
+                return rest.StartsWith("\"") ? rest.Substring(1, rest.IndexOf('"', 1) - 1) : rest.Split(',')[0];
+            }
+            var line1 = string.Format(CultureInfo.InvariantCulture, Loc("Short"), 12.72f, 1370f);
+            var line2 = string.Format(CultureInfo.InvariantCulture, Loc("ShortTrips"), 99, 99);
+            Check(line1.Length <= 40 && Loc("ShortNoTrips").Length <= 40, $"{lang}: Tracking bar line 1 '{line1}' is at most 40 characters");
+            Check(TrackingColours.Contrast(TrackingColours.HoverText, TrackingColours.HoverBackground) >= 4.5 && TrackingColours.Contrast("#CCCCCC", TrackingColours.HoverBackground) < 4.5, $"{lang}: hovered Tracking text reaches contrast 4.5 (and the stock #CCCCCC does not)");
+            Check(string.Format(CultureInfo.InvariantCulture, Loc("ShortTrip"), 1, 0).StartsWith("1 ") && !Loc("ShortTrip").Contains("trips") && !Loc("ShortTrip").Contains("viajes"), $"{lang}: one trip reads in the singular");
+            Check(line2.Length <= 48 && string.Format(CultureInfo.InvariantCulture, Loc("ShortDebuffs"), 99).Length <= 48, $"{lang}: Tracking bar line 2 '{line2}' is at most 48 characters");
+        }
 
         // 0.3.0.3: option labels fit the small map's frame.
         foreach (var lang in new[] { "enUS", "esES" })
