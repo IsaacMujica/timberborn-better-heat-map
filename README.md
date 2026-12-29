@@ -2,7 +2,7 @@
 
 Better Heat Map is a Timberborn mod that shows where your beavers walk and how long their trips take, on maps in Better Maps.
 
-[Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3865821706) · [All my Timberborn mods](https://github.com/IsaacMujica/timberborn-mods)
+[Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3865821706) · [mod.io page](https://mod.io/g/timberborn/m/better-heat-map) · [All my Timberborn mods](https://github.com/IsaacMujica/timberborn-mods)
 
 ![Live traffic on the big map, with flow arrows](pictures/01-traffic.jpg)
 
