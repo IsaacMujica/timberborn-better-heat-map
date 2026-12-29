@@ -1,0 +1,7 @@
+{
+  "KeyBindingGroupSpec": {
+    "Id": "LocalAI.CityHeatMap",
+    "Order": 10095,
+    "LocKey": "CityHeatMap.KeyBindingGroup"
+  }
+}

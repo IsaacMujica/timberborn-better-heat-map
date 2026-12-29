@@ -1,0 +1,15 @@
+{
+  "KeyBindingSpec": {
+    "Id": "LocalAI.CityHeatMap.TogglePanel",
+    "GroupId": "LocalAI.CityHeatMap",
+    "LocKey": "CityHeatMap.KeyBinding.TogglePanel",
+    "Order": 10,
+    "AllowOtherModifiers": false,
+    "DevModeOnly": false
+  },
+  "PrimaryInputBindingSpec": {
+    "Path": "/Keyboard/h",
+    "InputModifiers": "Ctrl, Shift",
+    "Unchangeable": false
+  }
+}

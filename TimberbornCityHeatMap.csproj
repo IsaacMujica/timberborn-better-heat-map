@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Game and Harmony DLLs are referenced in place (Private=false); nothing from the game is copied into this repo or the package. -->
+  <PropertyGroup>
+    <!-- No build-machine path in the DLL (PDB and source paths start at /src). -->
+    <PathMap>$(MSBuildProjectDirectory)=/src</PathMap>
+    <BetterMapsDll Condition="'$(BetterMapsDll)' == ''">$(MSBuildProjectDirectory)\..\TimberbornBetterMaps\TimberbornBetterMaps.dll</BetterMapsDll>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <Version>0.3.3.1</Version>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>TimberbornCityHeatMap</RootNamespace>
+    <AssemblyName>TimberbornCityHeatMap</AssemblyName>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="src/**/*.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <GameReference Include="Bindito.Core;UnityEngine.CoreModule;Timberborn.ModManagerScene;Timberborn.SingletonSystem;Timberborn.BaseComponentSystem;Timberborn.BehaviorSystem;Timberborn.CharacterMovementSystem;Timberborn.Characters;Timberborn.TerrainSystem;Timberborn.DwellingSystem;Timberborn.EnterableSystem;Timberborn.NeedSystem;Timberborn.NeedSpecs;Timberborn.StatusSystem;Timberborn.WorkSystem;Timberborn.EntityPanelSystem;Timberborn.CoreUI;Timberborn.SelectionSystem;Timberborn.RelationSystem;System.Collections.Immutable;Timberborn.TickSystem;Timberborn.MapStateSystem;Timberborn.TimeSystem;Timberborn.PlatformUtilities;Timberborn.GameSaveRuntimeSystem;Timberborn.GameSaveRepositorySystem;Timberborn.InputSystem;Timberborn.Localization;Timberborn.UILayoutSystem;Timberborn.Rendering;Timberborn.PathSystem;Timberborn.CameraSystem;Timberborn.EntitySystem;Timberborn.BuildingsNavigation;Timberborn.BlockSystem;Timberborn.TemplateSystem;Timberborn.BlueprintSystem;Timberborn.Yielding;Timberborn.Planting;Timberborn.Forestry;Timberborn.Common;Timberborn.Navigation;Timberborn.Buildings;Timberborn.ConstructionSites;Timberborn.GameDistricts;Timberborn.GameFactionSystem;Timberborn.AssetSystem;Timberborn.FactionSystem;Timberborn.Hauling;Timberborn.InventorySystem;UnityEngine.UIElementsModule;UnityEngine.IMGUIModule;UnityEngine.TextRenderingModule" />
+    <Reference Include="@(GameReference)" HintPath="$(TimberbornManagedDirectory)/%(Identity).dll" Private="false" />
+    <Reference Include="TimberbornBetterMaps" HintPath="$(BetterMapsDll)">
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="0Harmony" HintPath="$(TimberbornHarmonyDirectory)/0Harmony.dll" Private="false" />
+  </ItemGroup>
+</Project>

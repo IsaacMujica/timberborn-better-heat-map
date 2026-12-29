@@ -1,0 +1,190 @@
+ID,Text,Comment
+CityHeatMap.SettingRecordMovement,Record movement,Mod Settings toggle
+CityHeatMap.SettingRecordMovementTooltip,"Count where beavers and bots move, per map tile, split into walking, zipline riding and task groups.",Mod Settings tooltip
+CityHeatMap.SettingDecayHalfLife,Fade half-life (game hours),Mod Settings slider
+CityHeatMap.SettingDecayHalfLifeTooltip,"Recorded heat halves after this many game hours, so the map shows recent movement. 0 = never fades.",Mod Settings tooltip
+CityHeatMap.SettingTileOpacity,Heat opacity (%),Mod Settings slider
+CityHeatMap.SettingTileOpacityTooltip,How strongly the heat colour covers the map.,Mod Settings tooltip
+CityHeatMap.KeyBindingGroup,Better Heat Map,Key binding group
+CityHeatMap.KeyBinding.TogglePanel,Open or close the heat map panel,Key binding name
+CityHeatMap.Panel.Title,Better Heat Map,Panel title
+CityHeatMap.Panel.Button,Heat,Top-right button that opens the panel
+CityHeatMap.Panel.ButtonTooltip,Better Heat Map: where beavers and bots move (Ctrl+Shift+H),Tooltip of the Heat button
+CityHeatMap.Panel.Traffic,All traffic,Layer chip: walking plus zipline
+CityHeatMap.Panel.Walking,Walking,Layer chip
+CityHeatMap.Panel.Zipline,Zipline,Layer chip
+CityHeatMap.Panel.ByTask,By task,Layer chip: split by task group
+CityHeatMap.Panel.RoadSpots,Build a road here,Layer chip: walking on tiles without a road
+CityHeatMap.Panel.ZiplineImpact,Zipline impact,Layer chip: time ziplines saved per tile
+CityHeatMap.Panel.SpotsTitle,Busiest tiles without a road (click to look):,Title of the spot list
+CityHeatMap.Panel.Spot,"{0},{1}: {2} h",Spot chip: x y and walking hours
+CityHeatMap.Panel.Saved,"Ziplines saved {0} beaver-hours (walking at {1} m/s)",City total; {0} hours; {1} average walk speed
+CityHeatMap.Panel.NoWalkSpeed,Ziplines: not enough walking recorded yet.,Shown until a minute of walking is recorded
+CityHeatMap.Panel.Coverage,Coverage,Layer chip: work ranges of a building type
+CityHeatMap.Panel.Low,low,Legend: left end of the colour scale (blue)
+CityHeatMap.Panel.High,high,Legend: right end of the colour scale (red)
+CityHeatMap.Panel.CoverageType,"Building type (click to compute; builders, haulers and district centres by walking distance):",Coverage: title of the type chips
+CityHeatMap.Panel.CoverageNone,No finished buildings with a work range.,Coverage: no type found
+CityHeatMap.Panel.CoveragePick,Pick a building type to see its coverage.,Coverage status line before a type is computed
+CityHeatMap.Panel.CoverageStatus,"{0}: {1} of {2} targets outside",Coverage status line; type name; outside; targets
+CityHeatMap.Panel.Refresh,Refresh,Coverage: recompute ranges and targets
+CityHeatMap.Panel.WhatIf,What-if radius,Coverage: circles of the slider radius instead of real ranges
+CityHeatMap.Panel.CoverageSummary,"{0}: {1} buildings, {2} tiles in range, {3} targets, {4} outside every range",Coverage summary: type then buildings then tiles then targets then uncovered
+CityHeatMap.Panel.CoverageWhatIf,(what-if radius {0}),Coverage summary suffix: radius in tiles
+CityHeatMap.Panel.ClustersTitle,Missed or farthest targets (click to look):,Coverage: title of the cluster chips
+CityHeatMap.Panel.Cluster,"{0},{1}: {2}",Cluster chip: x y and number of targets
+CityHeatMap.Panel.Comfortable,Comfortable m,Travel: slider label for the comfortable walking distance in metres
+CityHeatMap.Panel.Computing,Measuring walking distances {0}...,Travel progress: done/total
+CityHeatMap.Panel.TravelSummary,"{0}: {1} buildings, {2} targets, {3} beyond {4:0} m, {5} without a path",Travel summary: type then buildings then targets then far then metres then no path
+CityHeatMap.Panel.FarCluster,"{0},{1}: {2} m",Travel cluster chip: x y and metres
+CityHeatMap.Panel.NoPath,no path,Travel cluster chip when a target cannot be reached
+CityHeatMap.Panel.IncludePaused,Include paused sites,Travel builders: chip; measure paused construction sites (drawn faded)
+CityHeatMap.Panel.TravelSites,"{0} active, {1} paused (faded), {2} with no hut district, {3} no path",Travel builders summary: active then paused then outside every hut district then no path
+CityHeatMap.Panel.Reset,Reset,Clears everything recorded
+CityHeatMap.Panel.Export,Export,Writes CSV and HTML maps
+CityHeatMap.Panel.Record,Record,Toggle chip: record movement on or off
+CityHeatMap.Panel.Status,"{0} tiles, {1} beaver-hours of movement",Status line; {0} tiles with heat; {1} hours
+CityHeatMap.Panel.Paused,(recording off),Status suffix
+CityHeatMap.Panel.NothingToExport,Nothing recorded yet.,Export status
+CityHeatMap.Panel.Exported,Saved {0},Export status; {0} file path
+CityHeatMap.Panel.ExportFailed,Export failed: {0},Export status; {0} error
+CityHeatMap.Task.all,All tasks,Task chip
+CityHeatMap.Task.builders,Builders,Task chip
+CityHeatMap.Task.haulers,Haulers,Task chip
+CityHeatMap.Task.harvest,Harvest,Task chip
+CityHeatMap.Task.planting,Planting,Task chip
+CityHeatMap.Task.needs,Needs,Task chip
+CityHeatMap.Task.work,Work,Task chip
+CityHeatMap.Task.idle,Idle,Task chip
+CityHeatMap.Task.other,Other,Task chip
+CityHeatMap.Panel.TopWalkers,Top walkers (click to look):,Walking: title over the chips of the walkers who moved most
+CityHeatMap.Panel.TaskMetres,Metres by task:,Walking: prefix of the metres-per-task line
+CityHeatMap.Panel.HalfLife,"Fade half-life (h, 0 = off)",Stepper label: game hours for recorded heat to halve
+CityHeatMap.Panel.TravelUnknown,"{0} sites have no access points listed by the game (unknown, not measured)",Travel: sites with an empty access list
+CityHeatMap.Tracking.Button,Tracking,Selection window button
+CityHeatMap.Tracking.Short,"Home to work {0:0.0} h, {1:0} m ({2} trips). Debuffs at work: {3}",Fragment summary
+CityHeatMap.Tracking.ShortNoTrips,"No home-to-work trip yet. Debuffs at work: {0}",Fragment summary without trips
+CityHeatMap.Tracking.Title,Tracking: {0},Window title with the name
+CityHeatMap.Tracking.ShowOnMap,Show on map,Button: highlight on the big map
+CityHeatMap.Tracking.Gone,"This character is gone, or tracking was reset.",Window text after death
+CityHeatMap.Tracking.Age,"Age {0} days. Workdays {1}. Moved {2:0.00} km, of which zipline {3:0.00} km.",Totals line
+CityHeatMap.Tracking.Averages,Average trips,Section
+CityHeatMap.Tracking.Average,"{0}: {1} trips, {2:0.00} h, {3:0} m",Average line
+CityHeatMap.Tracking.Trips,Last trips (newest first),Section
+CityHeatMap.Tracking.NoTrips,None recorded yet.,No trips
+CityHeatMap.Tracking.Trip,"{0} at {1}: {2:0.00} h, {3:0} m",Trip line
+CityHeatMap.Tracking.Kind.HomeToWork,Home to work,Trip kind
+CityHeatMap.Tracking.Kind.WorkToHome,Work to home,Trip kind
+CityHeatMap.Tracking.Kind.Need,Need trip,Trip kind
+CityHeatMap.Tracking.Debuffs,Debuffs picked up,Section
+CityHeatMap.Tracking.AtWork,At work: {0},Debuffs at work
+CityHeatMap.Tracking.OnTheWay,On the way: {0},Debuffs on the way
+CityHeatMap.Tracking.Tasks,Time moving by task,Section
+CityHeatMap.Tracking.Task,"{0}: {1:0}%",Task share
+CityHeatMap.Tracking.Budget,Time budget per day (estimate),Section
+CityHeatMap.Tracking.BudgetWait,Needs one game hour of tracking.,Budget not ready
+CityHeatMap.Tracking.BudgetLine,"Working {0:0.0} h, travelling {1:0.0} h, idle {2:0.0} h, sleeping {3:0.0} h, other {4:0.0} h (from {5:0} h tracked).",Budget line
+CityHeatMap.Tracking.BelowWarning,"Below the {0} warning: {1:0.0} h a day",Need below warning
+CityHeatMap.Tracking.Suggestions,Suggestions,Section
+CityHeatMap.Tracking.NoSuggestions,None: trips are short enough.,No suggestions
+CityHeatMap.Suggest.Commute,"Estimate from recorded trips: commute takes {0:0.0} h a day ({1:0} m each way). A home within {2:0} m of work would free {3:0.0} h a day.",Commute suggestion
+CityHeatMap.Suggest.Need,"Estimate from recorded trips: below the {0} warning {1:0.0} h a day. Need trips take {2:0.0} h ({3:0} m); {4:0} m closer ({5:0} m) would meet it before the warning.",Need suggestion
+CityHeatMap.Panel.City,City,Panel chip: city summary window
+CityHeatMap.City.Title,Better Heat Map: city summary,Window title
+CityHeatMap.City.Idle,"{0} of {1} tracked characters are idle more than {2:0}% of the day.",Idle count
+CityHeatMap.City.Worst,Worst commutes (click to select),Section
+CityHeatMap.City.NoCommutes,No home-to-work trip recorded yet.,Empty list
+CityHeatMap.City.WorstLine,"{0}: {1:0.00} h, {2:0} m ({3})",Worst commute row
+CityHeatMap.City.Districts,Districts,Section
+CityHeatMap.City.District,"{0}: {1} tracked, commute {2:0.00} h / {3:0} m, travel {4:0.0} h a day, idle {5:0.0} h a day, {6} idle over the limit",District row
+CityHeatMap.City.NoDistrict,No district,District name fallback
+CityHeatMap.City.Top,Top 5 suggestions (beaver-hours a day),Section
+CityHeatMap.City.TopCommute,"{0:0.0} h a day for {1} characters: homes within {2:0} m of their work",Top commute
+CityHeatMap.City.TopNeed,"{0:0.0} h a day for {1} characters: {2} buildings closer to homes and workplaces",Top need
+CityHeatMap.City.EstimateNote,All suggestions are estimates from recorded trips.,Footer
+CityHeatMap.Panel.Bottlenecks,Bottlenecks,Layer chip: seconds lost walking slower than normal
+CityHeatMap.Panel.BottleneckTitle,Slowest tiles: time lost against normal walking (click to look):,Title of the bottleneck spot list
+CityHeatMap.Tracking.WorkHours,"Working hours (game setting): {0:0}:00 to {1:0}:00, {2:0} h a day.",Work hours line
+CityHeatMap.Hint.House,"Free house: {0}.",Hint with a dwelling name and tile
+CityHeatMap.Hint.NoHouse,"No free house within {0:0} m of work in this district.",No free house hint
+CityHeatMap.Hint.Building,"Existing building in range: {0}.",Hint with a need building
+CityHeatMap.Hint.NoBuilding,"No known building of this kind within {0:0} m of home: build one.",No need building hint
+CityHeatMap.City.FarFood,Homes farthest from food (need-trip metres),Section
+CityHeatMap.City.FarWater,Homes farthest from water (need-trip metres),Section
+CityHeatMap.City.NoNeedTrips,No tagged need trip yet.,Empty list
+CityHeatMap.City.FarLine,"{0}: {1:0} m ({2} residents tracked)",Far home row
+CityHeatMap.Maps.Open,Open Better Maps,Better Maps
+CityHeatMap.Maps.Tube,Tubeway,Better Maps
+CityHeatMap.Maps.Now,Now,Better Maps
+CityHeatMap.Maps.SinceLoading,Since loading,Better Maps
+CityHeatMap.Maps.Source,Now,Better Maps option label (short: small map)
+CityHeatMap.Maps.SourceTooltip,On: Now (1 h half-life).\nOff: Since loading.,Better Maps
+CityHeatMap.Maps.Flow,Flow,Better Maps
+CityHeatMap.Maps.FlowTooltip,Traffic flow arrows.\nBig map only.,Better Maps
+CityHeatMap.Maps.Homes,Homes,Better Maps option label (short: small map)
+CityHeatMap.Maps.HomesTooltip,One dot per home. Each click cycles:\ncommute / food / water / leisure / off.,Better Maps
+CityHeatMap.Maps.Worst,Worst,Better Maps option label (short: small map)
+CityHeatMap.Maps.WorstTooltip,Home-to-work lines for the ten\nworst commutes. Big map only.,Better Maps
+CityHeatMap.Maps.Info,{0}: max {1:0.#} s,Better Maps
+CityHeatMap.Maps.LiveDescription,Seconds spent moving on each tile.\nNow: recent hours (1 h half-life).\nRed = busiest; log scale.,Better Maps
+CityHeatMap.Maps.TotalDescription,Seconds spent moving on each tile\nsince loading.\nRed = busiest; log scale.,Better Maps
+CityHeatMap.Maps.Name.traffic,Live traffic,Better Maps map name: first two letters unique
+CityHeatMap.Maps.Name.zipline,Ziplines,Better Maps map name: first two letters unique
+CityHeatMap.Maps.Name.tube,Tubeways,Better Maps map name: first two letters unique
+CityHeatMap.Maps.Name.slow,Slow spots,Better Maps map name: first two letters unique
+CityHeatMap.Maps.Name.walking,Walking,Better Maps map name: first two letters unique
+CityHeatMap.Maps.Name.roadspots,Road spots,Better Maps map name: first two letters unique
+CityHeatMap.Maps.Name.ziplineimpact,Effect of ziplines,Better Maps map name: first two letters unique
+CityHeatMap.Maps.Name.tasks,Tasks,Better Maps map name: first two letters unique
+CityHeatMap.Maps.Name.task.builders,Builders,Better Maps map name: first two letters unique
+CityHeatMap.Maps.Name.task.haulers,Haulers,Better Maps map name: first two letters unique
+CityHeatMap.Maps.Name.task.harvest,Gathering,Better Maps map name: first two letters unique
+CityHeatMap.Maps.Name.task.planting,Planting,Better Maps map name: first two letters unique
+CityHeatMap.Maps.Name.task.needs,Needs,Better Maps map name: first two letters unique
+CityHeatMap.Maps.Name.task.work,Workplaces,Better Maps map name: first two letters unique
+CityHeatMap.Maps.Name.task.idle,Idle,Better Maps map name: first two letters unique
+CityHeatMap.Maps.Name.task.other,Other,Better Maps map name: first two letters unique
+CityHeatMap.Measure.Record,Record movement,Measure switch
+CityHeatMap.Measure.RecordTooltip,"Count where beavers and bots move. Off stops all recording; the maps that need it switch off too.",Measure switch tooltip
+CityHeatMap.Measure.Live,Live view (last hour),Measure switch
+CityHeatMap.Measure.LiveTooltip,"Keep a second map of the last game hour. Off: no live map work and no Now option on the maps.",Measure switch tooltip
+CityHeatMap.Measure.Rides,Ziplines and tubeways,Measure switch
+CityHeatMap.Measure.RidesTooltip,"Tell rides apart from walking. Off removes the ride hooks; rides count as walking.",Measure switch tooltip
+CityHeatMap.Measure.Slow,Slow spots,Measure switch
+CityHeatMap.Measure.SlowTooltip,"Find tiles where walking is slow. Off: no slow-spot map and no scans.",Measure switch tooltip
+CityHeatMap.Measure.Roads,Road spots,Measure switch
+CityHeatMap.Measure.RoadsTooltip,"Find busy tiles that are not paths yet. Off: no road-spot map and no path scans.",Measure switch tooltip
+CityHeatMap.Measure.Tasks,Tasks,Measure switch
+CityHeatMap.Measure.TasksTooltip,"Split movement by task group. Off: no task maps and no task layers.",Measure switch tooltip
+CityHeatMap.Measure.Tracking,Beaver tracking,Measure switch
+CityHeatMap.Measure.TrackingTooltip,"Keep trips and debuffs per character. Off: no per-character sampling.",Measure switch tooltip
+CityHeatMap.Measure.NeedTrips,Need trips and time budget,Measure switch
+CityHeatMap.Measure.NeedTripsTooltip,"Tag trips by the need they served and keep each character's day budget. Needs Beaver tracking.",Measure switch tooltip
+CityHeatMap.Measure.CityTips,City tips,Measure switch
+CityHeatMap.Measure.CityTipsTooltip,"City window with worst commutes, districts and suggestions. Needs Need trips and time budget.",Measure switch tooltip
+CityHeatMap.Measure.Coverage,Work-range coverage,Measure switch
+CityHeatMap.Measure.CoverageTooltip,"Show which tiles a building type reaches. Off: no coverage passes.",Measure switch tooltip
+CityHeatMap.Measure.Walking,Walking distance,Measure switch
+CityHeatMap.Measure.WalkingTooltip,"Measure path distances for builders, haulers and districts. Off: no distance passes.",Measure switch tooltip
+CityHeatMap.Tracking.Off,"Beaver tracking is off. Turn on the Beaver tracking switch to see trips.",Tracking text when the switch is off
+CityHeatMap.City.Off,"City tips are off. Turn on the City tips switch (it needs Need trips and time budget and Beaver tracking).",City window text when the switch is off
+CityHeatMap.Measure.Background,Use background thread,Measure switch
+CityHeatMap.Measure.BackgroundTooltip,"Map scans, fading and city lists run on a second CPU thread. Off: all of it runs on the game thread.",Measure switch tooltip
+CityHeatMap.Measure.BackgroundCheck,Check background thread,Measure switch
+CityHeatMap.Measure.BackgroundCheckTooltip,"Every 30th background map and fading result is also computed on the game thread and compared. A difference turns the background thread off until you quit.",Measure switch tooltip
+CityHeatMap.Measure.ReuseCopy,Reuse unchanged map copy,Measure switch
+CityHeatMap.Measure.ReuseCopyTooltip,"Skip copying the map data for a scan when nothing changed since the last copy. Off: copy every time.",Measure switch tooltip
+CityHeatMap.Gear.Record,Record movement,Better Maps gear switch (18 characters max)
+CityHeatMap.Gear.Live,Live view,Better Maps gear switch (18 characters max)
+CityHeatMap.Gear.Rides,"Ziplines, tubes",Better Maps gear switch (18 characters max)
+CityHeatMap.Gear.Slow,Slow spots,Better Maps gear switch (18 characters max)
+CityHeatMap.Gear.Roads,Road spots,Better Maps gear switch (18 characters max)
+CityHeatMap.Gear.Tasks,Tasks,Better Maps gear switch (18 characters max)
+CityHeatMap.Gear.Tracking,Beaver tracking,Better Maps gear switch (18 characters max)
+CityHeatMap.Gear.NeedTrips,Need trips,Better Maps gear switch (18 characters max)
+CityHeatMap.Gear.CityTips,City tips,Better Maps gear switch (18 characters max)
+CityHeatMap.Gear.Coverage,Work coverage,Better Maps gear switch (18 characters max)
+CityHeatMap.Gear.Walking,Walking distance,Better Maps gear switch (18 characters max)
+CityHeatMap.Gear.Background,Background thread,Better Maps gear switch (18 characters max)
+CityHeatMap.Gear.BackgroundCheck,Check thread,Better Maps gear switch (18 characters max)
+CityHeatMap.Gear.ReuseCopy,Reuse map copy,Better Maps gear switch (18 characters max)

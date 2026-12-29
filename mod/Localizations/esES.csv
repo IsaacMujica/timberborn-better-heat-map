@@ -1,0 +1,190 @@
+ID,Text,Comment
+CityHeatMap.SettingRecordMovement,Registrar movimiento,Mod Settings toggle
+CityHeatMap.SettingRecordMovementTooltip,"Cuenta por dónde se mueven castores y bots en cada casilla del mapa: a pie, en tirolina y por grupo de tareas.",Mod Settings tooltip
+CityHeatMap.SettingDecayHalfLife,Vida media del desvanecido (horas de juego),Mod Settings slider
+CityHeatMap.SettingDecayHalfLifeTooltip,"El calor registrado se reduce a la mitad tras estas horas de juego, para mostrar el movimiento reciente. 0 = no se desvanece.",Mod Settings tooltip
+CityHeatMap.SettingTileOpacity,Opacidad del calor (%),Mod Settings slider
+CityHeatMap.SettingTileOpacityTooltip,Cuánto cubre el color del calor el mapa.,Mod Settings tooltip
+CityHeatMap.KeyBindingGroup,Better Heat Map,Key binding group
+CityHeatMap.KeyBinding.TogglePanel,Abrir o cerrar el panel del mapa de calor,Key binding name
+CityHeatMap.Panel.Title,Better Heat Map,Panel title
+CityHeatMap.Panel.Button,Calor,Top-right button that opens the panel
+CityHeatMap.Panel.ButtonTooltip,Better Heat Map: por dónde se mueven castores y bots (Ctrl+Mayús+H),Tooltip of the Heat button
+CityHeatMap.Panel.Traffic,Todo el tráfico,Layer chip: walking plus zipline
+CityHeatMap.Panel.Walking,A pie,Layer chip
+CityHeatMap.Panel.Zipline,Tirolina,Layer chip
+CityHeatMap.Panel.ByTask,Por tarea,Layer chip: split by task group
+CityHeatMap.Panel.RoadSpots,Construir camino aquí,Layer chip: walking on tiles without a road
+CityHeatMap.Panel.ZiplineImpact,Impacto de tirolinas,Layer chip: time ziplines saved per tile
+CityHeatMap.Panel.SpotsTitle,Casillas sin camino más transitadas (clic para ver):,Title of the spot list
+CityHeatMap.Panel.Spot,"{0},{1}: {2} h",Spot chip: x y and walking hours
+CityHeatMap.Panel.Saved,"Las tirolinas ahorraron {0} horas-castor (caminando a {1} m/s)",City total; {0} hours; {1} average walk speed
+CityHeatMap.Panel.NoWalkSpeed,Tirolinas: aún falta registrar caminatas.,Shown until a minute of walking is recorded
+CityHeatMap.Panel.Coverage,Cobertura,Layer chip: work ranges of a building type
+CityHeatMap.Panel.Low,bajo,Legend: left end of the colour scale (blue)
+CityHeatMap.Panel.High,alto,Legend: right end of the colour scale (red)
+CityHeatMap.Panel.CoverageType,"Tipo de edificio (clic para calcular; constructores, transportistas y centros de distrito por distancia a pie):",Coverage: title of the type chips
+CityHeatMap.Panel.CoverageNone,No hay edificios terminados con alcance de trabajo.,Coverage: no type found
+CityHeatMap.Panel.CoveragePick,Elige un tipo de edificio para ver su cobertura.,Coverage status line before a type is computed
+CityHeatMap.Panel.CoverageStatus,"{0}: {1} de {2} objetivos fuera",Coverage status line; type name; outside; targets
+CityHeatMap.Panel.Refresh,Actualizar,Coverage: recompute ranges and targets
+CityHeatMap.Panel.WhatIf,Radio hipotético,Coverage: circles of the slider radius instead of real ranges
+CityHeatMap.Panel.CoverageSummary,"{0}: {1} edificios, {2} casillas en alcance, {3} objetivos, {4} fuera de todo alcance",Coverage summary: type then buildings then tiles then targets then uncovered
+CityHeatMap.Panel.CoverageWhatIf,(radio hipotético {0}),Coverage summary suffix: radius in tiles
+CityHeatMap.Panel.ClustersTitle,Objetivos sin cubrir o más lejanos (clic para ver):,Coverage: title of the cluster chips
+CityHeatMap.Panel.Cluster,"{0},{1}: {2}",Cluster chip: x y and number of targets
+CityHeatMap.Panel.Comfortable,Cómodo m,Travel: slider label for the comfortable walking distance in metres
+CityHeatMap.Panel.Computing,Midiendo distancias a pie {0}...,Travel progress: done/total
+CityHeatMap.Panel.TravelSummary,"{0}: {1} edificios, {2} objetivos, {3} a más de {4:0} m, {5} sin camino",Travel summary: type then buildings then targets then far then metres then no path
+CityHeatMap.Panel.FarCluster,"{0},{1}: {2} m",Travel cluster chip: x y and metres
+CityHeatMap.Panel.NoPath,sin camino,Travel cluster chip when a target cannot be reached
+CityHeatMap.Panel.IncludePaused,Incluir obras pausadas,Travel builders: chip; measure paused construction sites (drawn faded)
+CityHeatMap.Panel.TravelSites,"{0} activas, {1} pausadas (atenuadas), {2} sin cabaña con distrito, {3} sin camino",Travel builders summary: active then paused then outside every hut district then no path
+CityHeatMap.Panel.Reset,Reiniciar,Clears everything recorded
+CityHeatMap.Panel.Export,Exportar,Writes CSV and HTML maps
+CityHeatMap.Panel.Record,Registrar,Toggle chip: record movement on or off
+CityHeatMap.Panel.Status,"{0} casillas, {1} horas-castor de movimiento",Status line; {0} tiles with heat; {1} hours
+CityHeatMap.Panel.Paused,(registro desactivado),Status suffix
+CityHeatMap.Panel.NothingToExport,Aún no hay nada registrado.,Export status
+CityHeatMap.Panel.Exported,Guardado {0},Export status; {0} file path
+CityHeatMap.Panel.ExportFailed,Error al exportar: {0},Export status; {0} error
+CityHeatMap.Task.all,Todas,Task chip
+CityHeatMap.Task.builders,Constructores,Task chip
+CityHeatMap.Task.haulers,Transportistas,Task chip
+CityHeatMap.Task.harvest,Cosecha,Task chip
+CityHeatMap.Task.planting,Plantación,Task chip
+CityHeatMap.Task.needs,Necesidades,Task chip
+CityHeatMap.Task.work,Trabajo,Task chip
+CityHeatMap.Task.idle,Ociosos,Task chip
+CityHeatMap.Task.other,Otras,Task chip
+CityHeatMap.Panel.TopWalkers,Quienes más caminan (clic para ver):,Walking: title over the chips of the walkers who moved most
+CityHeatMap.Panel.TaskMetres,Metros por tarea:,Walking: prefix of the metres-per-task line
+CityHeatMap.Panel.HalfLife,"Vida media del desvanecimiento (h, 0 = desactivado)",Stepper label: game hours for recorded heat to halve
+CityHeatMap.Panel.TravelUnknown,"{0} obras sin puntos de acceso en el juego (desconocidas, no medidas)",Travel: sites with an empty access list
+CityHeatMap.Tracking.Button,Seguimiento,Selection window button
+CityHeatMap.Tracking.Short,"Casa al trabajo {0:0.0} h, {1:0} m ({2} viajes). Penalizaciones en el trabajo: {3}",Fragment summary
+CityHeatMap.Tracking.ShortNoTrips,"Aún sin viaje de casa al trabajo. Penalizaciones en el trabajo: {0}",Fragment summary without trips
+CityHeatMap.Tracking.Title,Seguimiento: {0},Window title with the name
+CityHeatMap.Tracking.ShowOnMap,Ver en el mapa,Button: highlight on the big map
+CityHeatMap.Tracking.Gone,"Este personaje ya no está, o se reinició el seguimiento.",Window text after death
+CityHeatMap.Tracking.Age,"Edad {0} días. Jornadas {1}. Recorrió {2:0.00} km, de ellos {3:0.00} km en tirolina.",Totals line
+CityHeatMap.Tracking.Averages,Viajes promedio,Section
+CityHeatMap.Tracking.Average,"{0}: {1} viajes, {2:0.00} h, {3:0} m",Average line
+CityHeatMap.Tracking.Trips,Últimos viajes (más reciente primero),Section
+CityHeatMap.Tracking.NoTrips,Aún no hay registros.,No trips
+CityHeatMap.Tracking.Trip,"{0} a las {1}: {2:0.00} h, {3:0} m",Trip line
+CityHeatMap.Tracking.Kind.HomeToWork,Casa al trabajo,Trip kind
+CityHeatMap.Tracking.Kind.WorkToHome,Trabajo a casa,Trip kind
+CityHeatMap.Tracking.Kind.Need,Viaje por necesidad,Trip kind
+CityHeatMap.Tracking.Debuffs,Penalizaciones recibidas,Section
+CityHeatMap.Tracking.AtWork,En el trabajo: {0},Debuffs at work
+CityHeatMap.Tracking.OnTheWay,En el camino: {0},Debuffs on the way
+CityHeatMap.Tracking.Tasks,Tiempo en movimiento por tarea,Section
+CityHeatMap.Tracking.Task,"{0}: {1:0}%",Task share
+CityHeatMap.Tracking.Budget,Uso del tiempo por día (estimación),Section
+CityHeatMap.Tracking.BudgetWait,Necesita una hora de juego de seguimiento.,Budget not ready
+CityHeatMap.Tracking.BudgetLine,"Trabajando {0:0.0} h, viajando {1:0.0} h, ocioso {2:0.0} h, durmiendo {3:0.0} h, otros {4:0.0} h (de {5:0} h registradas).",Budget line
+CityHeatMap.Tracking.BelowWarning,"Bajo el aviso de {0}: {1:0.0} h al día",Need below warning
+CityHeatMap.Tracking.Suggestions,Sugerencias,Section
+CityHeatMap.Tracking.NoSuggestions,Ninguna: los viajes son lo bastante cortos.,No suggestions
+CityHeatMap.Suggest.Commute,"Estimación según los viajes registrados: el trayecto al trabajo toma {0:0.0} h al día ({1:0} m por tramo). Una casa a menos de {2:0} m del trabajo liberaría {3:0.0} h al día.",Commute suggestion
+CityHeatMap.Suggest.Need,"Estimación según los viajes registrados: bajo el aviso de {0} {1:0.0} h al día. Los viajes por necesidad toman {2:0.0} h ({3:0} m); {4:0} m más cerca ({5:0} m) lo cubriría antes del aviso.",Need suggestion
+CityHeatMap.Panel.City,Ciudad,Panel chip: city summary window
+CityHeatMap.City.Title,Better Heat Map: resumen de la ciudad,Window title
+CityHeatMap.City.Idle,"{0} de {1} personajes registrados están ociosos más del {2:0}% del día.",Idle count
+CityHeatMap.City.Worst,Peores trayectos (clic para seleccionar),Section
+CityHeatMap.City.NoCommutes,Aún no hay viajes de casa al trabajo.,Empty list
+CityHeatMap.City.WorstLine,"{0}: {1:0.00} h, {2:0} m ({3})",Worst commute row
+CityHeatMap.City.Districts,Distritos,Section
+CityHeatMap.City.District,"{0}: {1} registrados, trayecto {2:0.00} h / {3:0} m, viaje {4:0.0} h al día, ocio {5:0.0} h al día, {6} sobre el límite de ocio",District row
+CityHeatMap.City.NoDistrict,Sin distrito,District name fallback
+CityHeatMap.City.Top,Las 5 mejores sugerencias (horas-castor al día),Section
+CityHeatMap.City.TopCommute,"{0:0.0} h al día para {1} personajes: casas a menos de {2:0} m de su trabajo",Top commute
+CityHeatMap.City.TopNeed,"{0:0.0} h al día para {1} personajes: edificios de {2} más cerca de casas y trabajos",Top need
+CityHeatMap.City.EstimateNote,Todas las sugerencias son estimaciones según los viajes registrados.,Footer
+CityHeatMap.Panel.Bottlenecks,Cuellos de botella,Layer chip: seconds lost walking slower than normal
+CityHeatMap.Panel.BottleneckTitle,Casillas más lentas: tiempo perdido frente a caminar normal (clic para ver):,Title of the bottleneck spot list
+CityHeatMap.Tracking.WorkHours,"Horario laboral (ajuste del juego): {0:0}:00 a {1:0}:00, {2:0} h al día.",Work hours line
+CityHeatMap.Hint.House,"Casa libre: {0}.",Hint with a dwelling name and tile
+CityHeatMap.Hint.NoHouse,"No hay casa libre a menos de {0:0} m del trabajo en este distrito.",No free house hint
+CityHeatMap.Hint.Building,"Edificio existente en rango: {0}.",Hint with a need building
+CityHeatMap.Hint.NoBuilding,"No hay edificio conocido de este tipo a menos de {0:0} m de casa: construye uno.",No need building hint
+CityHeatMap.City.FarFood,Casas más lejos de la comida (metros por viaje),Section
+CityHeatMap.City.FarWater,Casas más lejos del agua (metros por viaje),Section
+CityHeatMap.City.NoNeedTrips,Aún no hay viajes por necesidad clasificados.,Empty list
+CityHeatMap.City.FarLine,"{0}: {1:0} m ({2} residentes registrados)",Far home row
+CityHeatMap.Maps.Open,Abrir Better Maps,Better Maps
+CityHeatMap.Maps.Tube,Tubos,Better Maps
+CityHeatMap.Maps.Now,Ahora,Better Maps
+CityHeatMap.Maps.SinceLoading,Desde la carga,Better Maps
+CityHeatMap.Maps.Source,Ahora,Better Maps option label (short: small map)
+CityHeatMap.Maps.SourceTooltip,Activado: Ahora (vida media 1 h).\nDesactivado: Desde la carga.,Better Maps
+CityHeatMap.Maps.Flow,Flujo,Better Maps
+CityHeatMap.Maps.FlowTooltip,Flechas del flujo de tráfico.\nSolo en el mapa grande.,Better Maps
+CityHeatMap.Maps.Homes,Hogares,Better Maps option label (short: small map)
+CityHeatMap.Maps.HomesTooltip,Un punto por hogar. Cada clic cambia:\ntrabajo / comida / agua / ocio / apagado.,Better Maps
+CityHeatMap.Maps.Worst,Peores,Better Maps option label (short: small map)
+CityHeatMap.Maps.WorstTooltip,Líneas hogar-trabajo de los diez\npeores viajes. Solo en el mapa grande.,Better Maps
+CityHeatMap.Maps.Info,{0}: máx. {1:0.#} s,Better Maps
+CityHeatMap.Maps.LiveDescription,Segundos de movimiento por casilla.\nAhora: horas recientes (vida media 1 h).\nRojo = más uso; escala logarítmica.,Better Maps
+CityHeatMap.Maps.TotalDescription,Segundos de movimiento por casilla\ndesde la carga.\nRojo = más uso; escala logarítmica.,Better Maps
+CityHeatMap.Maps.Name.traffic,Tráfico,Better Maps map name: first two letters unique
+CityHeatMap.Maps.Name.zipline,Tirolinas,Better Maps map name: first two letters unique
+CityHeatMap.Maps.Name.tube,Tubos,Better Maps map name: first two letters unique
+CityHeatMap.Maps.Name.slow,Zonas lentas,Better Maps map name: first two letters unique
+CityHeatMap.Maps.Name.walking,A pie,Better Maps map name: first two letters unique
+CityHeatMap.Maps.Name.roadspots,Hacer caminos aquí,Better Maps map name: first two letters unique
+CityHeatMap.Maps.Name.ziplineimpact,Efecto de tirolinas,Better Maps map name: first two letters unique
+CityHeatMap.Maps.Name.tasks,Tareas,Better Maps map name: first two letters unique
+CityHeatMap.Maps.Name.task.builders,Constructores,Better Maps map name: first two letters unique
+CityHeatMap.Maps.Name.task.haulers,Acarreo,Better Maps map name: first two letters unique
+CityHeatMap.Maps.Name.task.harvest,Recolección,Better Maps map name: first two letters unique
+CityHeatMap.Maps.Name.task.planting,Siembra,Better Maps map name: first two letters unique
+CityHeatMap.Maps.Name.task.needs,Necesidades,Better Maps map name: first two letters unique
+CityHeatMap.Maps.Name.task.work,Lugares de trabajo,Better Maps map name: first two letters unique
+CityHeatMap.Maps.Name.task.idle,Inactivos,Better Maps map name: first two letters unique
+CityHeatMap.Maps.Name.task.other,Otros,Better Maps map name: first two letters unique
+CityHeatMap.Measure.Record,Registrar movimiento,Measure switch
+CityHeatMap.Measure.RecordTooltip,"Cuenta por dónde se mueven castores y bots. Apagado detiene todo el registro; los mapas que lo necesitan también se apagan.",Measure switch tooltip
+CityHeatMap.Measure.Live,Vista en vivo (última hora),Measure switch
+CityHeatMap.Measure.LiveTooltip,"Guarda un segundo mapa de la última hora de juego. Apagado: sin trabajo del mapa en vivo y sin la opción Ahora en los mapas.",Measure switch tooltip
+CityHeatMap.Measure.Rides,Tirolinas y tubos,Measure switch
+CityHeatMap.Measure.RidesTooltip,"Distingue los viajes de caminar. Apagado quita los ganchos de viaje; los viajes cuentan como caminar.",Measure switch tooltip
+CityHeatMap.Measure.Slow,Puntos lentos,Measure switch
+CityHeatMap.Measure.SlowTooltip,"Busca casillas donde caminar es lento. Apagado: sin mapa de puntos lentos y sin búsquedas.",Measure switch tooltip
+CityHeatMap.Measure.Roads,Puntos para caminos,Measure switch
+CityHeatMap.Measure.RoadsTooltip,"Busca casillas concurridas que aún no son camino. Apagado: sin ese mapa y sin revisar caminos.",Measure switch tooltip
+CityHeatMap.Measure.Tasks,Tareas,Measure switch
+CityHeatMap.Measure.TasksTooltip,"Separa el movimiento por grupo de tareas. Apagado: sin mapas ni capas de tareas.",Measure switch tooltip
+CityHeatMap.Measure.Tracking,Seguimiento de castores,Measure switch
+CityHeatMap.Measure.TrackingTooltip,"Guarda viajes y penalizaciones por personaje. Apagado: sin muestreo por personaje.",Measure switch tooltip
+CityHeatMap.Measure.NeedTrips,Viajes por necesidad y reparto del día,Measure switch
+CityHeatMap.Measure.NeedTripsTooltip,"Etiqueta cada viaje con la necesidad que cubrió y guarda el reparto del día de cada personaje. Necesita Seguimiento de castores.",Measure switch tooltip
+CityHeatMap.Measure.CityTips,Consejos de ciudad,Measure switch
+CityHeatMap.Measure.CityTipsTooltip,"Ventana de ciudad con los peores trayectos, distritos y sugerencias. Necesita Viajes por necesidad y reparto del día.",Measure switch tooltip
+CityHeatMap.Measure.Coverage,Cobertura de alcance,Measure switch
+CityHeatMap.Measure.CoverageTooltip,"Muestra qué casillas alcanza un tipo de edificio. Apagado: sin cálculos de cobertura.",Measure switch tooltip
+CityHeatMap.Measure.Walking,Distancia a pie,Measure switch
+CityHeatMap.Measure.WalkingTooltip,"Mide distancias de camino para constructores, transportistas y distritos. Apagado: sin cálculos de distancia.",Measure switch tooltip
+CityHeatMap.Tracking.Off,"El seguimiento de castores está apagado. Enciende el interruptor Seguimiento de castores para ver los viajes.",Tracking text when the switch is off
+CityHeatMap.City.Off,"Los consejos de ciudad están apagados. Enciende el interruptor Consejos de ciudad (necesita Viajes por necesidad y reparto del día y Seguimiento de castores).",City window text when the switch is off
+CityHeatMap.Measure.Background,Usar hilo en segundo plano,Measure switch
+CityHeatMap.Measure.BackgroundTooltip,"Mapas, desvanecimiento y listas de ciudad se calculan en un segundo hilo de CPU. Apagado: todo en el hilo del juego.",Measure switch tooltip
+CityHeatMap.Measure.BackgroundCheck,Comprobar segundo plano,Measure switch
+CityHeatMap.Measure.BackgroundCheckTooltip,"Cada 30 resultados de mapas y desvanecimiento del segundo hilo se calculan también en el hilo del juego y se comparan. Una diferencia apaga el segundo hilo hasta salir.",Measure switch tooltip
+CityHeatMap.Measure.ReuseCopy,Reusar copia sin cambios,Measure switch
+CityHeatMap.Measure.ReuseCopyTooltip,"No copia los datos del mapa para un cálculo si nada cambió desde la última copia. Apagado: copia siempre.",Measure switch tooltip
+CityHeatMap.Gear.Record,Registrar,Better Maps gear switch (18 characters max)
+CityHeatMap.Gear.Live,Vista en vivo,Better Maps gear switch (18 characters max)
+CityHeatMap.Gear.Rides,"Tirolinas, tubos",Better Maps gear switch (18 characters max)
+CityHeatMap.Gear.Slow,Puntos lentos,Better Maps gear switch (18 characters max)
+CityHeatMap.Gear.Roads,Puntos caminos,Better Maps gear switch (18 characters max)
+CityHeatMap.Gear.Tasks,Tareas,Better Maps gear switch (18 characters max)
+CityHeatMap.Gear.Tracking,Seguir castores,Better Maps gear switch (18 characters max)
+CityHeatMap.Gear.NeedTrips,Viajes necesidad,Better Maps gear switch (18 characters max)
+CityHeatMap.Gear.CityTips,Consejos ciudad,Better Maps gear switch (18 characters max)
+CityHeatMap.Gear.Coverage,Cobertura,Better Maps gear switch (18 characters max)
+CityHeatMap.Gear.Walking,Distancia a pie,Better Maps gear switch (18 characters max)
+CityHeatMap.Gear.Background,Segundo plano,Better Maps gear switch (18 characters max)
+CityHeatMap.Gear.BackgroundCheck,Comprobar hilo,Better Maps gear switch (18 characters max)
+CityHeatMap.Gear.ReuseCopy,Reusar copia,Better Maps gear switch (18 characters max)

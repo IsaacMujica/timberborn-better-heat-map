@@ -1,0 +1,22 @@
+{
+  "Name": "Better Heat Map",
+  "Version": "0.3.3.1",
+  "Id": "LocalAI.TimberbornCityHeatMap",
+  "MinimumGameVersion": "1.1.2.9",
+  "Description": "Records walking, zipline and tubeway traffic per tile, with live and since-loading heat maps in Better Maps (required). Includes bottlenecks, task groups, home and trip marks. Exports CSV and HTML to Documents\\Timberborn\\Maps. Optional settings in Mod Settings. Read only: it does not change what beavers do.",
+  "RequiredMods": [
+    {
+      "Id": "LocalAI.TimberbornBetterMaps",
+      "MinimumVersion": "0.2.2.0"
+    },
+    {
+      "Id": "Harmony",
+      "MinimumVersion": "2.4.1"
+    }
+  ],
+  "OptionalMods": [
+    {
+      "Id": "eMka.ModSettings"
+    }
+  ]
+}
